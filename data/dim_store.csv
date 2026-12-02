@@ -1,0 +1,21 @@
+StoreKey,StoreName,Channel,City,Country,Region,Latitude,Longitude,OpenDate,SquareFeet
+1,Aurora New York,Retail,New York,United States,North America,40.7128,-74.006,2020-07-01,23000
+2,Aurora Chicago,Retail,Chicago,United States,North America,41.8781,-87.6298,2014-12-21,19000
+3,Aurora Seattle,Retail,Seattle,United States,North America,47.6062,-122.3321,2019-05-23,17000
+4,Aurora Denver,Retail,Denver,United States,North America,39.7392,-104.9903,2017-03-14,19000
+5,Aurora Toronto,Retail,Toronto,Canada,North America,43.6532,-79.3832,2022-04-11,19000
+6,Aurora London,Retail,London,United Kingdom,Europe,51.5074,-0.1278,2019-05-22,23000
+7,Aurora Berlin,Retail,Berlin,Germany,Europe,52.52,13.405,2015-09-30,29000
+8,Aurora Paris,Retail,Paris,France,Europe,48.8566,2.3522,2017-10-11,15000
+9,Aurora Amsterdam,Retail,Amsterdam,Netherlands,Europe,52.3676,4.9041,2019-01-19,11000
+10,Aurora Sydney,Retail,Sydney,Australia,Asia Pacific,-33.8688,151.2093,2015-04-13,26000
+11,Aurora Singapore,Retail,Singapore,Singapore,Asia Pacific,1.3521,103.8198,2015-11-28,15000
+12,Aurora Tokyo,Retail,Tokyo,Japan,Asia Pacific,35.6762,139.6503,2019-12-26,26000
+13,Aurora Bengaluru,Retail,Bengaluru,India,Asia Pacific,12.9716,77.5946,2018-04-13,23000
+14,Aurora São Paulo,Retail,São Paulo,Brazil,Latin America,-23.5505,-46.6333,2018-09-13,17000
+15,Aurora Mexico City,Retail,Mexico City,Mexico,Latin America,19.4326,-99.1332,2017-08-10,25000
+16,Aurora Santiago,Retail,Santiago,Chile,Latin America,-33.4489,-70.6693,2019-11-23,25000
+17,Aurora Online - North America,Online,,,North America,,,2019-01-01,
+18,Aurora Online - Europe,Online,,,Europe,,,2019-01-01,
+19,Aurora Online - Asia Pacific,Online,,,Asia Pacific,,,2019-01-01,
+20,Aurora Online - Latin America,Online,,,Latin America,,,2019-01-01,

@@ -1,0 +1,174 @@
+ProductKey,ProductName,Subcategory,Category,Brand,UnitCost,ListPrice,LaunchDate
+1,Wildbound Basecamp Tent 2.0,Tents,Camping,Wildbound,324.79,536.37,2022-07-04
+2,  Northpeak  Horizon Tent Sport ,Tents,Camping,Northpeak,116.51,207.65,2021-10-08
+3,BlueRidge Co Canyon Tent Sport,Tents,Camping,BlueRidge Co,182.08,349.54,2024-04-02
+4,TrailForge Basecamp Tent Pro,Tents,Camping,TrailForge,202.66,309.54,2021-02-18
+5,Wildbound Trail Tent X,Tents,Camping,Wildbound,86.17,169.71,2021-11-07
+6,BlueRidge Co Ember Tent 2.0,Tents,Camping,BlueRidge Co,178.79,316.71,2022-03-14
+7,Wildbound Summit Tent X,Tents,Camping,Wildbound,252.2,451.42,2022-06-11
+8,Northpeak Glacier Tent Sport,Tents,Camping,Northpeak,281.55,512.14,2020-12-13
+9,Northpeak Tundra Sleeping Bag Pro,Sleeping Bags,Camping,Northpeak,38.17,61.4,2021-01-29
+10,Summit & Co Storm Sleeping Bag 2.0,Sleeping Bags,Camping,Summit & Co,84.9,168.06,2022-05-26
+11,Northpeak Cascade Sleeping Bag Max,Sleeping Bags,Camping,Northpeak,122.03,205.35,2021-08-11
+12,Summit & Co Basecamp Sleeping Bag Lite,Sleeping Bags,Camping,Summit & Co,74.15,142.98,2022-04-28
+13,BlueRidge Co Tundra Sleeping Bag Lite,Sleeping Bags,Camping,BlueRidge Co,60.46,113.46,2021-12-07
+14,Summit & Co Ember Sleeping Bag Elite,Sleeping Bags,Camping,Summit & Co,85.97,137.21,2023-06-08
+15,Wildbound Horizon Sleeping Bag Elite,Sleeping Bags,Camping,Wildbound,51.68,90.64,2021-11-12
+16,BlueRidge Co Summit Sleeping Bag Pro,Sleeping Bags,Camping,BlueRidge Co,69.61,117.29,2022-01-24
+17,BlueRidge Co Ridge Sleeping Bag X,Sleeping Bags,Camping,BlueRidge Co,140.96,232.63,2020-08-19
+18,TrailForge Tundra Sleeping Bag X,Sleeping Bags,Camping,TrailForge,76.91,145.38,2024-01-10
+19,Aurora Gear Horizon Sleeping Bag Pro,Sleeping Bags,Camping,Aurora Gear,53.1,118.13,2021-08-27
+20,BlueRidge Co Horizon Stove Kit Elite,Camp Kitchen,Camping,BlueRidge Co,48.41,82.73,2021-12-09
+21,Wildbound Canyon Stove Kit Sport,Camp Kitchen,Camping,Wildbound,37.43,69.4,2022-11-25
+22,TrailForge Basecamp Stove Kit Sport,Camp Kitchen,Camping,TrailForge,65.77,112.51,2022-08-01
+23,TrailForge Alpine Stove Kit Pro,Camp Kitchen,Camping,TrailForge,42.36,68.23,2023-08-31
+24,BlueRidge Co Summit Stove Kit Classic,Camp Kitchen,Camping,BlueRidge Co,43.62,77.17,2021-01-05
+25,TrailForge Cascade Stove Kit 2.0,Camp Kitchen,Camping,TrailForge,13.93,22.16,2022-12-24
+26,  Aurora  Gear Glacier Stove Kit Lite ,Camp Kitchen,Camping,Aurora Gear,36.09,87.22,2022-05-27
+27,Summit & Co Glacier Stove Kit Lite,Camp Kitchen,Camping,Summit & Co,58.19,111.6,2022-06-03
+28,TrailForge Tundra Headlamp 2.0,Lighting,Camping,TrailForge,23.2,35.61,2021-01-04
+29,Aurora Gear Glacier Headlamp Classic,Lighting,Camping,Aurora Gear,9.9,25.7,2020-09-11
+30,Aurora Gear Cascade Headlamp Pro,Lighting,Camping,Aurora Gear,20.36,48.73,2020-10-19
+31,BlueRidge Co Canyon Headlamp Classic,Lighting,Camping,BlueRidge Co,33.5,63.54,2022-10-08
+32,Northpeak Ridge Headlamp Lite,Lighting,Camping,Northpeak,12.79,24.96,2020-12-14
+33,Northpeak Trail Headlamp X,Lighting,Camping,Northpeak,42.92,65.53,2022-03-28
+34,Aurora Gear Alpine Headlamp Pro,Lighting,Camping,Aurora Gear,10.87,23.57,2022-06-09
+35,Aurora Gear Horizon Headlamp Sport,Lighting,Camping,Aurora Gear,13.34,27.99,2021-07-27
+36,Northpeak Summit Jacket Lite,Jackets,Apparel,Northpeak,182.26,330.44,2020-08-09
+37,TrailForge Glacier Jacket Classic,Jackets,Apparel,TrailForge,101.71,157.34,2021-10-09
+38,Northpeak Cascade Jacket Lite,Jackets,Apparel,Northpeak,65.48,117.89,2022-12-27
+39,Aurora Gear Horizon Jacket Sport,Jackets,Apparel,Aurora Gear,97.77,206.19,2023-02-13
+40,TrailForge Tundra Jacket 2.0,Jackets,Apparel,TrailForge,131.55,223.31,2022-06-06
+41,TrailForge Canyon Jacket Lite,Jackets,Apparel,TrailForge,116.48,194.99,2022-01-30
+42,Summit & Co Trail Jacket X,Jackets,Apparel,Summit & Co,176.45,281.42,2024-12-09
+43,Northpeak Canyon Jacket Pro,Jackets,Apparel,Northpeak,162.18,302.66,2020-09-22
+44,Northpeak Ridge Jacket X,Jackets,Apparel,Northpeak,60.84,121.48,2023-02-16
+45,BlueRidge Co Basecamp Jacket Max,Jackets,Apparel,BlueRidge Co,100.08,186.28,2021-04-29
+46,Wildbound Cascade Jacket Max,Jackets,Apparel,Wildbound,67.42,129.0,2022-11-23
+47,Aurora Gear Canyon Jacket X,Jackets,Apparel,Aurora Gear,80.1,180.88,2023-04-12
+48,BlueRidge Co Ember Base Layer Elite,Base Layers,Apparel,BlueRidge Co,51.79,80.61,2022-10-04
+49,Summit & Co Tundra Base Layer Elite,Base Layers,Apparel,Summit & Co,38.69,76.74,2021-06-02
+50,Aurora Gear Cascade Base Layer Sport,Base Layers,Apparel,Aurora Gear,24.26,53.11,2021-11-11
+51,BlueRidge Co Summit Base Layer Pro,Base Layers,Apparel,BlueRidge Co,24.0,43.95,2021-12-22
+52,BlueRidge Co Canyon Base Layer Pro,Base Layers,Apparel,BlueRidge Co,31.11,47.81,2021-04-24
+53,Wildbound Glacier Base Layer 2.0,Base Layers,Apparel,Wildbound,48.34,80.91,2021-09-07
+54,Wildbound Basecamp Base Layer Lite,Base Layers,Apparel,Wildbound,38.26,74.09,2022-04-17
+55,Aurora Gear Ridge Base Layer Classic,Base Layers,Apparel,Aurora Gear,16.68,35.71,2024-03-08
+56,Aurora Gear Ember Base Layer Classic,Base Layers,Apparel,Aurora Gear,35.22,78.05,2021-11-27
+57,Wildbound Ridge Base Layer X,Base Layers,Apparel,Wildbound,32.51,65.4,2021-09-20
+58,Summit & Co Alpine Base Layer Max,Base Layers,Apparel,Summit & Co,33.27,57.96,2021-03-18
+59,Wildbound Trail Base Layer Max,Base Layers,Apparel,Wildbound,43.07,85.87,2023-05-01
+60,BlueRidge Co Ember Hiking Boot Sport,Footwear,Apparel,BlueRidge Co,92.18,170.68,2021-03-08
+61,Aurora Gear Tundra Hiking Boot X,Footwear,Apparel,Aurora Gear,46.74,117.17,2020-08-19
+62,Northpeak Horizon Hiking Boot 2.0,Footwear,Apparel,Northpeak,104.0,179.45,2020-08-30
+63,Aurora Gear Ridge Hiking Boot 2.0,Footwear,Apparel,Aurora Gear,101.61,217.99,2025-02-01
+64,  Aurora  Gear Basecamp Hiking Boot Lite ,Footwear,Apparel,Aurora Gear,73.16,158.24,2023-04-14
+65,BlueRidge Co Summit Hiking Boot X,Footwear,Apparel,BlueRidge Co,77.66,138.78,2022-12-22
+66,TrailForge Storm Hiking Boot Lite,Footwear,Apparel,TrailForge,140.14,219.56,2021-04-25
+67,TrailForge Basecamp Hiking Boot Classic,Footwear,Apparel,TrailForge,101.4,169.85,2021-06-20
+68,Northpeak Trail Hiking Boot Pro,Footwear,Apparel,Northpeak,56.68,91.45,2021-01-04
+69,TrailForge Cascade Hiking Boot Lite,Footwear,Apparel,TrailForge,34.65,70.81,2020-12-25
+70,Summit & Co Glacier Hiking Boot Sport,Footwear,Apparel,Summit & Co,49.05,78.58,2020-08-13
+71,Wildbound Cascade Beanie 2.0,Accessories,Apparel,Wildbound,9.08,18.07,2022-11-26
+72,Summit & Co Basecamp Beanie Lite,Accessories,Apparel,Summit & Co,9.92,16.21,2020-11-26
+73,Northpeak Horizon Beanie Max,Accessories,Apparel,Northpeak,16.88,34.46,2020-08-02
+74,TrailForge Cascade Beanie 2.0,Accessories,Apparel,TrailForge,8.41,16.93,2021-04-03
+75,Summit & Co Summit Beanie Max,Accessories,Apparel,Summit & Co,20.67,35.46,2021-01-26
+76,Summit & Co Glacier Beanie 2.0,Accessories,Apparel,Summit & Co,22.67,37.99,2021-07-30
+77,  BlueRidge  Co Storm Beanie Elite ,Accessories,Apparel,BlueRidge Co,14.53,28.97,2022-01-03
+78,Northpeak Glacier Beanie Max,Accessories,Apparel,Northpeak,20.47,34.44,2021-12-12
+79,  Aurora  Gear Trail Beanie Classic ,Accessories,Apparel,Aurora Gear,8.72,22.68,2021-07-21
+80,  Northpeak  Trail Beanie Lite ,Accessories,Apparel,Northpeak,19.79,32.63,2021-08-04
+81,Summit & Co Glacier Beanie Pro,Accessories,Apparel,Summit & Co,17.83,31.97,2021-01-23
+82,Aurora Gear Storm Beanie Sport,Accessories,Apparel,Aurora Gear,22.3,45.46,2021-03-09
+83,Wildbound Trail Rope X,Ropes,Climbing,Wildbound,154.03,270.73,2023-04-30
+84,Wildbound Alpine Rope Lite,Ropes,Climbing,Wildbound,92.08,180.14,2022-04-24
+85,Aurora Gear Alpine Rope 2.0,Ropes,Climbing,Aurora Gear,116.44,274.18,2020-12-18
+86,Wildbound Ridge Rope Max,Ropes,Climbing,Wildbound,192.82,292.52,2022-02-07
+87,  Wildbound  Horizon Rope Pro ,Ropes,Climbing,Wildbound,113.01,189.81,2024-07-03
+88,TrailForge Summit Rope Pro,Ropes,Climbing,TrailForge,94.49,149.86,2020-09-25
+89,Aurora Gear Tundra Rope Classic,Ropes,Climbing,Aurora Gear,63.11,145.49,2023-11-29
+90,Northpeak Summit Rope 2.0,Ropes,Climbing,Northpeak,75.41,147.12,2021-11-05
+91,Summit & Co Trail Rope Pro,Ropes,Climbing,Summit & Co,121.94,208.24,2022-04-14
+92,TrailForge Cascade Harness Sport,Harnesses,Climbing,TrailForge,67.9,113.76,2021-12-31
+93,Wildbound Horizon Harness X,Harnesses,Climbing,Wildbound,56.23,103.95,2020-09-15
+94,Aurora Gear Horizon Harness Sport,Harnesses,Climbing,Aurora Gear,49.15,100.48,2022-04-02
+95,Summit & Co Storm Harness 2.0,Harnesses,Climbing,Summit & Co,51.46,103.14,2022-12-13
+96,  BlueRidge  Co Canyon Harness Pro ,Harnesses,Climbing,BlueRidge Co,43.16,83.89,2022-05-13
+97,  Northpeak  Summit Harness X ,Harnesses,Climbing,Northpeak,52.87,109.85,2021-12-24
+98,TrailForge Horizon Harness Classic,Harnesses,Climbing,TrailForge,63.41,112.04,2020-07-29
+99,Wildbound Glacier Harness Classic,Harnesses,Climbing,Wildbound,81.54,128.2,2022-10-27
+100,Northpeak Basecamp Harness Max,Harnesses,Climbing,Northpeak,75.54,115.41,2022-09-27
+101,Aurora Gear Horizon Carabiner Elite,Carabiners,Climbing,Aurora Gear,4.13,10.73,2022-02-24
+102,Aurora Gear Ember Carabiner Sport,Carabiners,Climbing,Aurora Gear,12.67,29.51,2021-11-09
+103,TrailForge Storm Carabiner Max,Carabiners,Climbing,TrailForge,17.8,28.34,2023-03-14
+104,BlueRidge Co Canyon Carabiner Lite,Carabiners,Climbing,BlueRidge Co,13.91,22.86,2021-05-20
+105,Wildbound Canyon Carabiner Sport,Carabiners,Climbing,Wildbound,4.74,9.08,2022-10-02
+106,Summit & Co Ember Carabiner Max,Carabiners,Climbing,Summit & Co,11.11,22.9,2021-02-17
+107,BlueRidge Co Glacier Carabiner Pro,Carabiners,Climbing,BlueRidge Co,14.52,26.76,2021-01-30
+108,Aurora Gear Summit Carabiner 2.0,Carabiners,Climbing,Aurora Gear,6.83,14.05,2023-06-24
+109,BlueRidge Co Horizon Carabiner 2.0,Carabiners,Climbing,BlueRidge Co,15.98,29.97,2021-01-05
+110,Northpeak Storm Carabiner Pro,Carabiners,Climbing,Northpeak,13.75,23.42,2020-07-18
+111,TrailForge Summit Carabiner X,Carabiners,Climbing,TrailForge,7.89,16.04,2022-09-03
+112,TrailForge Summit Carabiner Classic,Carabiners,Climbing,TrailForge,8.64,15.55,2021-06-09
+113,Summit & Co Ember Bike X,Bikes,Cycling,Summit & Co,1203.57,2304.29,2021-08-15
+114,TrailForge Ember Bike Elite,Bikes,Cycling,TrailForge,1029.35,1722.42,2022-12-10
+115,TrailForge Trail Bike Pro,Bikes,Cycling,TrailForge,1200.66,2261.2,2022-11-08
+116,Summit & Co Basecamp Bike 2.0,Bikes,Cycling,Summit & Co,991.79,1504.89,2021-07-20
+117,Wildbound Glacier Bike Sport,Bikes,Cycling,Wildbound,553.2,951.84,2022-03-20
+118,Northpeak Tundra Bike Max,Bikes,Cycling,Northpeak,692.05,1422.65,2025-02-08
+119,Northpeak Trail Bike Max,Bikes,Cycling,Northpeak,839.13,1464.72,2022-11-04
+120,Aurora Gear Ridge Bike Elite,Bikes,Cycling,Aurora Gear,331.6,715.0,2022-01-20
+121,BlueRidge Co Canyon Bike Pro,Bikes,Cycling,BlueRidge Co,301.68,603.16,2021-12-23
+122,Northpeak Storm Bike X,Bikes,Cycling,Northpeak,687.5,1232.88,2021-10-18
+123,TrailForge Trail Helmet X,Helmets,Cycling,TrailForge,44.63,78.8,2020-11-16
+124,Wildbound Trail Helmet Classic,Helmets,Cycling,Wildbound,26.89,47.77,2020-11-15
+125,Wildbound Glacier Helmet Pro,Helmets,Cycling,Wildbound,90.08,187.01,2023-06-25
+126,Wildbound Basecamp Helmet 2.0,Helmets,Cycling,Wildbound,76.84,131.07,2022-05-29
+127,TrailForge Cascade Helmet Max,Helmets,Cycling,TrailForge,40.89,66.04,2021-06-23
+128,TrailForge Ember Helmet Max,Helmets,Cycling,TrailForge,89.75,136.55,2021-11-18
+129,Northpeak Glacier Helmet Max,Helmets,Cycling,Northpeak,70.64,136.12,2021-01-12
+130,Wildbound Alpine Helmet Sport,Helmets,Cycling,Wildbound,46.14,95.44,2022-12-06
+131,Aurora Gear Horizon Helmet X,Helmets,Cycling,Aurora Gear,44.17,90.74,2021-03-08
+132,Wildbound Ridge Helmet Elite,Helmets,Cycling,Wildbound,38.66,67.67,2021-04-18
+133,Northpeak Storm Groupset Classic,Bike Parts,Cycling,Northpeak,47.23,93.93,2021-08-04
+134,Aurora Gear Ridge Groupset Max,Bike Parts,Cycling,Aurora Gear,20.03,51.88,2021-11-25
+135,Summit & Co Ember Groupset Sport,Bike Parts,Cycling,Summit & Co,10.25,17.45,2022-08-14
+136,TrailForge Basecamp Groupset Max,Bike Parts,Cycling,TrailForge,49.47,89.73,2021-02-24
+137,Wildbound Glacier Groupset Sport,Bike Parts,Cycling,Wildbound,82.08,147.76,2024-03-02
+138,BlueRidge Co Storm Groupset 2.0,Bike Parts,Cycling,BlueRidge Co,17.73,27.7,2021-12-30
+139,BlueRidge Co Ridge Groupset X,Bike Parts,Cycling,BlueRidge Co,20.17,39.09,2020-08-19
+140,TrailForge Trail Groupset X,Bike Parts,Cycling,TrailForge,72.76,114.02,2021-11-05
+141,Northpeak Horizon Groupset Elite,Bike Parts,Cycling,Northpeak,70.32,120.7,2024-09-21
+142,Aurora Gear Cascade Groupset Sport,Bike Parts,Cycling,Aurora Gear,11.52,28.48,2024-08-25
+143,  Aurora  Gear Canyon Groupset Sport ,Bike Parts,Cycling,Aurora Gear,57.62,134.82,2021-03-25
+144,Summit & Co Storm Groupset 2.0,Bike Parts,Cycling,Summit & Co,62.4,96.24,2021-12-29
+145,BlueRidge Co Canyon Kayak 2.0,Kayaks,Water Sports,BlueRidge Co,277.18,544.22,2022-03-30
+146,Wildbound Trail Kayak Lite,Kayaks,Water Sports,Wildbound,784.73,1228.86,2022-02-26
+147,TrailForge Summit Kayak Max,Kayaks,Water Sports,TrailForge,482.07,915.26,2022-09-08
+148,Northpeak Trail Kayak Elite,Kayaks,Water Sports,Northpeak,472.46,945.06,2022-06-05
+149,TrailForge Glacier Kayak Classic,Kayaks,Water Sports,TrailForge,914.73,1391.81,2021-06-28
+150,Aurora Gear Canyon Kayak Pro,Kayaks,Water Sports,Aurora Gear,328.03,734.91,2021-12-15
+151,Northpeak Canyon Kayak Max,Kayaks,Water Sports,Northpeak,305.81,581.84,2021-11-19
+152,Northpeak Storm Kayak Elite,Kayaks,Water Sports,Northpeak,396.8,725.64,2020-12-11
+153,BlueRidge Co Alpine Kayak Pro,Kayaks,Water Sports,BlueRidge Co,720.31,1435.69,2024-12-21
+154,BlueRidge Co Alpine Paddle 2.0,Paddles,Water Sports,BlueRidge Co,52.75,86.79,2022-09-03
+155,Aurora Gear Storm Paddle Max,Paddles,Water Sports,Aurora Gear,35.72,87.26,2022-04-10
+156,Northpeak Alpine Paddle Sport,Paddles,Water Sports,Northpeak,72.54,127.65,2021-11-21
+157,Summit & Co Canyon Paddle Pro,Paddles,Water Sports,Summit & Co,44.85,68.85,2022-10-13
+158,BlueRidge Co Canyon Paddle Max,Paddles,Water Sports,BlueRidge Co,42.66,81.16,2023-02-23
+159,Northpeak Glacier Paddle Classic,Paddles,Water Sports,Northpeak,66.11,119.75,2021-07-03
+160,Aurora Gear Ember Paddle Pro,Paddles,Water Sports,Aurora Gear,70.34,161.24,2020-12-26
+161,Wildbound Canyon Paddle Max,Paddles,Water Sports,Wildbound,63.15,101.36,2022-11-17
+162,Summit & Co Tundra Paddle Sport,Paddles,Water Sports,Summit & Co,105.38,188.57,2022-06-25
+163,Summit & Co Ember Paddle X,Paddles,Water Sports,Summit & Co,33.36,59.31,2022-04-24
+164,Wildbound Basecamp Paddle 2.0,Paddles,Water Sports,Wildbound,101.19,188.28,2022-01-13
+165,Summit & Co Basecamp Life Vest Max,Life Vests,Water Sports,Summit & Co,50.66,77.82,2021-09-15
+166,BlueRidge Co Ember Life Vest Sport,Life Vests,Water Sports,BlueRidge Co,24.24,43.22,2022-04-16
+167,Aurora Gear Summit Life Vest Max,Life Vests,Water Sports,Aurora Gear,38.63,92.8,2022-02-10
+168,Aurora Gear Canyon Life Vest 2.0,Life Vests,Water Sports,Aurora Gear,39.62,84.95,2021-07-20
+169,Summit & Co Trail Life Vest Elite,Life Vests,Water Sports,Summit & Co,37.3,67.39,2021-11-10
+170,BlueRidge Co Glacier Life Vest Elite,Life Vests,Water Sports,BlueRidge Co,55.4,92.44,2022-04-02
+171,Northpeak Ridge Life Vest Sport,Life Vests,Water Sports,Northpeak,57.08,108.85,2020-10-02
+172,Wildbound Tundra Life Vest Pro,Life Vests,Water Sports,Wildbound,37.7,62.68,2020-10-01
+173,Aurora Gear Storm Life Vest Elite,Life Vests,Water Sports,Aurora Gear,52.68,116.23,2021-03-02

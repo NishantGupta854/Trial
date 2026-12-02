@@ -1,0 +1,32 @@
+// =====================================================================
+// Row-level security (RLS)
+// Modeling > Manage roles > New role. Add the table filter shown.
+// Test with Modeling > View as > (role) and "Other user".
+// =====================================================================
+
+// ---------------------------------------------------------------------
+// Role 1: "Europe Only"  (STATIC RLS)
+// Table: Store
+[Region] = "Europe"
+
+// ---------------------------------------------------------------------
+// Role 2: "Sales Rep"  (DYNAMIC RLS: each rep sees only their own sales)
+// Table: SalesRep
+[Email] = USERPRINCIPALNAME ()
+// Test: View as > Other user = marco.moreau@aurora-outfitters.example
+//       (any Email from data/dim_salesrep.csv works)
+
+// ---------------------------------------------------------------------
+// Role 3: "Regional Manager"  (DYNAMIC RLS with a lookup)
+// A manager sees every store in their region.
+// Table: Store
+[Region]
+    = LOOKUPVALUE (
+        SalesRep[Rep Region],
+        SalesRep[Email], USERPRINCIPALNAME ()
+    )
+// Test: View as > Other user = the email of a "Regional Manager" row.
+
+// ---------------------------------------------------------------------
+// In the Power BI Service: dataset > Security > add users/groups to each role.
+// RLS applies to Viewers only (workspace Admins/Members/Contributors bypass it).

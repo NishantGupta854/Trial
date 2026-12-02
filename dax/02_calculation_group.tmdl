@@ -1,0 +1,68 @@
+// =====================================================================
+// Aurora Outfitters | 'Time Intelligence' calculation group
+//
+// One set of time calculations that works on ANY measure: drop the
+// 'Time Calculation' column onto a matrix column, and every measure in
+// the values area gets Current / MTD / YTD / PY / YoY % etc.
+//
+// How to use: TMDL view > paste > Apply (after 01_measures.tmdl).
+// If Desktop complains about "discourage implicit measures", open
+// Model view > Calculation group once (it switches that setting on),
+// delete the empty group it created, then apply this script again.
+// =====================================================================
+createOrReplace
+
+	table 'Time Intelligence'
+
+		calculationGroup
+			precedence: 10
+
+			calculationItem Current = SELECTEDMEASURE ()
+				ordinal: 0
+
+			calculationItem MTD = CALCULATE ( SELECTEDMEASURE (), DATESMTD ( 'Date'[Date] ) )
+				ordinal: 1
+
+			calculationItem QTD = CALCULATE ( SELECTEDMEASURE (), DATESQTD ( 'Date'[Date] ) )
+				ordinal: 2
+
+			calculationItem YTD = CALCULATE ( SELECTEDMEASURE (), DATESYTD ( 'Date'[Date] ) )
+				ordinal: 3
+
+			calculationItem PY = CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+				ordinal: 4
+
+			calculationItem 'PY YTD' = CALCULATE ( SELECTEDMEASURE (), DATESYTD ( SAMEPERIODLASTYEAR ( 'Date'[Date] ) ) )
+				ordinal: 5
+
+			calculationItem YoY =
+					VAR _cur = SELECTEDMEASURE ()
+					VAR _py = CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+					RETURN
+						IF ( NOT ISBLANK ( _py ), _cur - _py )
+				ordinal: 6
+
+			calculationItem 'YoY %' =
+					VAR _cur = SELECTEDMEASURE ()
+					VAR _py = CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+					RETURN
+						DIVIDE ( _cur - _py, _py )
+				ordinal: 7
+				formatStringDefinition = "+0.0%;-0.0%;0.0%"
+
+			calculationItem 'Rolling 3M' = CALCULATE ( SELECTEDMEASURE (), DATESINPERIOD ( 'Date'[Date], MAX ( 'Date'[Date] ), -3, MONTH ) )
+				ordinal: 8
+
+		column 'Time Calculation'
+			dataType: string
+			summarizeBy: none
+			sourceColumn: Name
+			sortByColumn: Ordinal
+
+		column Ordinal
+			dataType: int64
+			isHidden
+			summarizeBy: sum
+			sourceColumn: Ordinal
+
+		partition 'Time Intelligence' = calculationGroup

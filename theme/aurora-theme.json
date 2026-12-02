@@ -1,0 +1,62 @@
+{
+  "name": "Aurora Outfitters",
+  "dataColors": [
+    "#2563EB", "#0D9488", "#F59E0B", "#7C3AED",
+    "#DB2777", "#475569", "#0EA5E9", "#A16207",
+    "#93C5FD", "#5EEAD4", "#FCD34D", "#C4B5FD"
+  ],
+  "foreground": "#1F2937",
+  "foregroundNeutralSecondary": "#6B7280",
+  "foregroundNeutralTertiary": "#9CA3AF",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F3F4F6",
+  "backgroundNeutral": "#E5E7EB",
+  "tableAccent": "#2563EB",
+  "good": "#1A7F5A",
+  "neutral": "#B7791F",
+  "bad": "#C4314B",
+  "maximum": "#1E3A8A",
+  "center": "#60A5FA",
+  "minimum": "#DBEAFE",
+  "null": "#D1D5DB",
+  "hyperlink": "#2563EB",
+  "visitedHyperlink": "#7C3AED",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#111827" },
+    "title":   { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1F2937" },
+    "header":  { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1F2937" },
+    "label":   { "fontSize": 10, "fontFace": "Segoe UI", "color": "#4B5563" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E5E7EB" } }, "radius": 8 }],
+        "dropShadow": [{ "show": false }],
+        "padding": [{ "top": 8, "bottom": 8, "left": 10, "right": 10 }],
+        "title": [{ "show": true, "fontSize": 12, "fontColor": { "solid": { "color": "#1F2937" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F3F5F9" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#F3F5F9" } }, "transparency": 0 }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [{ "gridHorizontal": true, "gridHorizontalColor": { "solid": { "color": "#F3F4F6" } } }]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "grid": [{ "gridHorizontal": true, "gridHorizontalColor": { "solid": { "color": "#F3F4F6" } } }]
+      }
+    }
+  }
+}

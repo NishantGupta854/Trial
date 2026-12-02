@@ -1,0 +1,35 @@
+// =====================================================================
+// Field parameters (let report viewers choose WHAT to see)
+//
+// Easiest: Modeling > New parameter > Fields, tick the fields below, name
+// it as shown. Power BI writes exactly this DAX for you. You can also
+// paste it via Modeling > New table (then the UI wizard is skipped, so
+// prefer the wizard: it adds the metadata that makes the slicer work).
+// =====================================================================
+
+// 1) Metric Selector: swaps the measure shown in a chart
+Metric Selector = {
+    ("Net Sales",      NAMEOF ( '_Measures'[Net Sales] ),      0),
+    ("Gross Margin",   NAMEOF ( '_Measures'[Gross Margin] ),   1),
+    ("Gross Margin %", NAMEOF ( '_Measures'[Gross Margin %] ), 2),
+    ("Units Sold",     NAMEOF ( '_Measures'[Units Sold] ),     3),
+    ("Orders",         NAMEOF ( '_Measures'[Orders] ),         4),
+    ("Return Rate %",  NAMEOF ( '_Measures'[Return Rate %] ),  5)
+}
+
+// 2) Dimension Selector: swaps the axis / grouping of a chart
+Dimension Selector = {
+    ("Category",     NAMEOF ( 'Product'[Category] ),    0),
+    ("Brand",        NAMEOF ( 'Product'[Brand] ),       1),
+    ("Region",       NAMEOF ( 'Store'[Region] ),        2),
+    ("Channel",      NAMEOF ( 'Store'[Channel] ),       3),
+    ("Segment",      NAMEOF ( 'Customer'[Segment] ),    4),
+    ("Loyalty Tier", NAMEOF ( 'Customer'[LoyaltyTier] ), 5)
+}
+
+// 3) Optional title measure that follows the Metric Selector slicer.
+//    Create in the _Measures table AFTER the field parameter exists.
+Metric Chart Title =
+    SELECTEDVALUE ( 'Metric Selector'[Metric Selector], "Net Sales" )
+        & " by "
+        & SELECTEDVALUE ( 'Dimension Selector'[Dimension Selector], "Category" )

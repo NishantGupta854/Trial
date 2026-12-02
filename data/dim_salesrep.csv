@@ -1,0 +1,13 @@
+SalesRepKey,SalesRepName,Email,Region,Title,ManagerName
+1,Priya Lopez,priya.lopez@aurora-outfitters.example,North America,Regional Manager,
+2,Marco Moreau,marco.moreau@aurora-outfitters.example,North America,Sales Representative,Priya Lopez
+3,Marco Rossi,marco.rossi@aurora-outfitters.example,North America,Sales Representative,Priya Lopez
+4,Ana Moreau,ana.moreau@aurora-outfitters.example,Europe,Regional Manager,
+5,Sara Sharma,sara.sharma@aurora-outfitters.example,Europe,Sales Representative,Ana Moreau
+6,Grace Chen,grace.chen@aurora-outfitters.example,Europe,Sales Representative,Ana Moreau
+7,Hiro Silva,hiro.silva@aurora-outfitters.example,Asia Pacific,Regional Manager,
+8,Hiro Müller,hiro.muller@aurora-outfitters.example,Asia Pacific,Sales Representative,Hiro Silva
+9,Hana Fischer,hana.fischer@aurora-outfitters.example,Asia Pacific,Sales Representative,Hiro Silva
+10,Leo Reyes,leo.reyes@aurora-outfitters.example,Latin America,Regional Manager,
+11,Priya Fischer,priya.fischer@aurora-outfitters.example,Latin America,Sales Representative,Leo Reyes
+12,Mia Okafor,mia.okafor@aurora-outfitters.example,Latin America,Sales Representative,Leo Reyes
